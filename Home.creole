@@ -4,6 +4,7 @@
 //This license allows reusers to distribute, remix, adapt, and build upon the material in any medium or format for **noncommercial purposes only**, and only so long as attribution is given to the creator. If you remix, adapt or build upon the material, **you must license the modified material under identical terms**. For **commercial permissions contact:** hello@token.kitchen//
 
 //**English Version**: is currently being translated and published in a separate Github Repository: https://github.com/sherminvo/TokenEconomyBook/wiki //
+
 //**German Version**: is currently being translated and published in a separate Github Repository: https://github.com/sherminvo/TokenEconomyBuch/wiki //
 
 //**Print book (paperback & hardcopy) and eBook editions** are also available on Amazon (https://amzn.to/2W7lQ8h) & other online bookstores.//
@@ -28,7 +29,7 @@
 
 *[[ トークンを追跡する：ビットコイン、ブロックチェーン、その他の分散型台帳]]
 
-*[[ トークンセキュリティ: 暗号技術]]]
+*[[ トークンセキュリティ: 暗号技術]]
 
 *[[ 誰がトークンを支配しているのか? ユーザー中心のアイデンティティ]]
 
