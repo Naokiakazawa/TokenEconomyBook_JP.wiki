@@ -1,0 +1,79 @@
+**//Welcome to the TokenEconomyBook wiki! (Japanese Version)//**
+
+//**Licence**: [[Creative Commons CC-BY-NC-SA|https://creativecommons.org/licenses/by-nc-sa/4.0/]]//
+//This license allows reusers to distribute, remix, adapt, and build upon the material in any medium or format for **noncommercial purposes only**, and only so long as attribution is given to the creator. If you remix, adapt or build upon the material, **you must license the modified material under identical terms**. For **commercial permissions contact:** hello@token.kitchen//
+
+//**English Version**: is currently being translated and published in a separate Github Repository: https://github.com/sherminvo/TokenEconomyBook/wiki //
+//**German Version**: is currently being translated and published in a separate Github Repository: https://github.com/sherminvo/TokenEconomyBuch/wiki //
+
+//**Print book (paperback & hardcopy) and eBook editions** are also available on Amazon (https://amzn.to/2W7lQ8h) & other online bookstores.//
+----
+**目次**
+
+*[[ インプリント & ライセンス]]
+
+*[[ 本書について]]
+
+*[[ 読み方]]
+
+*[[ 謝辞]]
+
+*[[ 表・図]]
+
+*[[ はじめに]]
+
+**[[ Web3基礎]]**
+
+*[[ トークン化されたネットワーク: Web3, ステートフルウェブ]]
+
+*[[ トークンを追跡する：ビットコイン、ブロックチェーン、その他の分散型台帳]]
+
+*[[ トークンセキュリティ: 暗号技術]]]
+
+*[[ 誰がトークンを支配しているのか? ユーザー中心のアイデンティティ]]
+
+**[[ Web3アプリケーション]]
+
+*[[ スマートコントラクト]]**
+
+*[[ Web3ネットワークやDAOの制度経済学]]
+
+*[[ Web3ネットワークやDAOのガバナンス]]
+
+*[[ トークン]]
+
+**[[ トークンエコノミクス と 分散型金融]]**
+
+*[[ お金と分散型金融(DeFi)の未来]]
+
+*[[ ステーブルトークン]]
+
+*[[ プライバシートークン]]
+
+*[[ トレーディングトークン, アトミックスワップ & 分散型取引所]]
+
+*[[ レンディングトークン - 分散型クレジットシステム]]
+
+*[[ トークンセール:ICO, ITO, IEO, STO]]
+
+**[[ ユースケース]]**
+
+*[[ アセットトークン & 部分的な所有権]]
+
+*[[ 目的駆動型トークン]]
+
+*[[ Steemit, Hive & Reddit: トークン化されたソーシャルネットワーク]]
+
+*[[ Basic Attention Token: 広告の再発明]]
+
+*[[ Token Curated Registries - 「探索」の新境地]]
+
+*[[ トークンシステムの設計方法]]
+
+**[[付録]]**
+
+*[[ ビットコインとWeb3の起源]]
+
+*[[ スケーラビリティソリューション]]
+
+*[[ Libra & Celo]]
