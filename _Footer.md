@@ -1,4 +1,4 @@
-### Licence
+### ライセンス
 
 Copyleft 2020, Shermin Voshmgir:
 [Creative Commons CC-BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
@@ -14,4 +14,4 @@ Copyleft 2020, Shermin Voshmgir:
 
 **ドイツ語版**: ドイツ語版は現在、別のGithubレポジトリで翻訳・公開されています。: https://github.com/sherminvo/TokenEconomyBuch/wiki
 
-**プリント版** (ペーパーバック & ハードコピー) と **電子版** は、Amazon(https://amzn.to/2W7lQ8h)やその他オンラインショップで入手可能です。
+**プリント版** (ペーパーバック & ハードコピー) と **電子版** は、Amazon(https://amzn.to/2W7lQ8h) やその他オンラインショップで入手可能です。
