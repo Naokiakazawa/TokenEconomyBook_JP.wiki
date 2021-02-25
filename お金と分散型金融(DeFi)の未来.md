@@ -24,7 +24,7 @@
 **認識可能性** お金は通貨トークンの価値を容易に識別できなければなりません。
 
 
-### マネーの種類 {#types-of-money}
+### マネーの種類
 
 歴史的には、さまざまな種類のお金が登場しました。現代社会の支配的なお金とは法定紙幣(fiat money)です。法定通貨の流通する前の時代では、実物貨幣(commodity money: 金など素材そのものが価値を持つ貨幣のこと)や代表貨幣(representative money: 金本位制のように金に交換可能という意味で価値を持つ貨幣のこと)が広く使われていました。
 
@@ -99,8 +99,6 @@
 > 暗号トークンは、さまざまな経済的機能を果たすことができる全く新しい異質な資産クラスです。暗号トークンの摩擦のない発行や決済プロセスは、現実世界の多くの資産またはアクセス権を銀行で受け入れ可能な資産に変換できるようになります。
 
 > 実物資産からデジタル資産、そしてあらゆる種類のアクセス権に至るまで、経済活動をトークン化することは、長期的には交換媒体に関して絶対的優位にいた中央銀行が発行するお金の地位を脅かすことになるかもしれません。実体経済のトークン化は、金融システムと実体経済とともにマネーシステムと統合されていくことになるでしょう。
-
-> Tokenizing economic activities, from real assets to digital assets and all types of access rights, could impact the role of central bank money as a geographical monopolist providing a medium of exchange, once mass adoption of the Web3 manifests and necessary network effects kick in. Such tokenization of the real economy could also lead to the merging of the financial stems with the real economy. 
 
 > DeFi という用語には、プライバシーが保護された支払いシステム（プライバシートークン）や、安定的に保護された支払いシステム（ステーブルトークン）、P2P交換（トークン交換）、P2P資金調達（トークン販売）、P2Pクレジットと貸付（分散型貸付）、P2P保険、さらにはP2Pデリバティブ関連商品など、実に多様な分散型台帳の上に構築された分散的で許可の不要な金融アプリケーションを含みます。これらのWeb3ベースのDeFiアプリケーションは、潜在的に、従来の金融サービスを一般公開させ、金融市場の現在の非効率性を軽減させることにつながります。
 
